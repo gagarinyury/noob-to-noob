@@ -1,5 +1,7 @@
 # Noob to Noob
 
+> **We moved.** The new shelf, with fresh projects, is here: **[github.com/noob-to-noob](https://github.com/noob-to-noob)**. This page stays, so old links keep working.
+
 I don't know 3D. I don't know shaders. I just ask.
 
 This is the code behind the videos on **[AI, Noob to Noob](https://www.youtube.com/@AINoobToNoob)**. All of it was written by Claude Opus 5.6. I typed a few sentences and complained.
